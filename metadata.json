@@ -1,0 +1,6 @@
+{
+  "name": "Aero-Design Intelligence Suite",
+  "description": "CATIA 기반 항공설계 검증, 표준 부품 생성 및 ERP 연동 BOM 자동화 지능형 툴세트",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,90 @@
+{
+  "company": "Hanwha Aerospace",
+  "version": "1.4.0",
+  "lastUpdated": "2026-07-16T18:00:00Z",
+  "drawingRules": {
+    "dimensions": {
+      "requireToleranceOnCritical": true,
+      "criticalToleranceRange": {
+        "min": -0.05,
+        "max": 0.05
+      },
+      "allowOverlappingLines": false,
+      "preferredUnit": "mm"
+    },
+    "annotations": {
+      "requiredNotes": [
+        "GENERAL NOTES",
+        "MATERIAL SPECIFICATION",
+        "HEAT TREATMENT",
+        "SURFACE FINISH",
+        "SHARP EDGES TO BE DEBURRED"
+      ],
+      "bannedWords": [
+        "MOCK_UP",
+        "TBD",
+        "TEMPORARY",
+        "REFERENCE_ONLY"
+      ],
+      "heatTreatmentRequiredPrefixes": [
+        "HRC",
+        "HB",
+        "ANNEAL"
+      ]
+    },
+    "standards": {
+      "allowedLayers": [
+        "0",
+        "DEFPOINTS",
+        "TITLE_BLOCK",
+        "DIMENSION",
+        "GEOMETRY",
+        "TEXT",
+        "HIDDEN_LINE",
+        "CENTER_LINE"
+      ],
+      "titleBlockRequiredFields": [
+        "DRAWING_NUMBER",
+        "REVISION",
+        "TITLE",
+        "SCALE",
+        "MATERIAL",
+        "WEIGHT",
+        "DESIGNER",
+        "APPROVER"
+      ],
+      "standardSheetSizes": [
+        "A0",
+        "A1",
+        "A2",
+        "A3",
+        "A4"
+      ]
+    }
+  },
+  "standardParts": {
+    "numberingFormat": "HW-{TYPE}-{PARAM}-{MATERIAL}",
+    "allowedMaterials": [
+      "Titanium Gr5 (Ti-6Al-4V)",
+      "Inconel 718",
+      "Stainless Steel 316L",
+      "Alumium 7075-T6",
+      "Alloy Steel 4340"
+    ],
+    "fasteners": {
+      "sizes": ["M3", "M4", "M5", "M6", "M8", "M10", "M12", "M16", "M20", "M24"],
+      "pitches": {
+        "M3": 0.5,
+        "M4": 0.7,
+        "M5": 0.8,
+        "M6": 1.0,
+        "M8": 1.25,
+        "M10": 1.5,
+        "M12": 1.75,
+        "M16": 2.0,
+        "M20": 2.5,
+        "M24": 3.0
+      }
+    }
+  }
+}
